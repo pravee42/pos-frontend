@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-g" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="Bike Sales & Service Shop Management App"
+    />
+    <title>Abipravi ERP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: 'hsl(0 0% 100%)',
+              foreground: 'hsl(224 71.4% 4.1%)',
+              card: 'hsl(0 0% 100%)',
+              'card-foreground': 'hsl(224 71.4% 4.1%)',
+              popover: 'hsl(0 0% 100%)',
+              'popover-foreground': 'hsl(224 71.4% 4.1%)',
+              primary: '#0F57F0',
+              'primary-foreground': 'hsl(210 40% 98%)',
+              secondary: 'hsl(220 14.3% 95.9%)',
+              'secondary-foreground': 'hsl(224 71.4% 4.1%)',
+              muted: 'hsl(220 14.3% 95.9%)',
+              'muted-foreground': 'hsl(220 8.9% 46.1%)',
+              accent: 'hsl(220 13% 91%)',
+              'accent-foreground': 'hsl(224 71.4% 4.1%)',
+              destructive: '#F00F57',
+              'destructive-foreground': 'hsl(224 71.4% 4.1%)',
+              success: '#57F00F',
+              'success-foreground': 'hsl(224 71.4% 4.1%)',
+              warning: 'hsl(43.8 95.8% 53.1%)',
+              'warning-foreground': 'hsl(224 71.4% 4.1%)',
+              border: 'hsl(220 13% 91%)',
+              input: 'hsl(220 13% 91%)',
+              ring: '#0F57F0',
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+      @media print {
+        body * {
+          visibility: hidden;
+        }
+        #printable-invoice, #printable-invoice * {
+          visibility: visible;
+        }
+        #printable-invoice {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "recharts": "https://aistudiocdn.com/recharts@^3.1.2",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.8.2"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background text-foreground antialiased">
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
